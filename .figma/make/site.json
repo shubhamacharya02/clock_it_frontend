@@ -1,0 +1,10 @@
+{
+  "description": "Find recipes by dish name or image and conveniently purchase ingredients online for seamless meal preparation and cooking inspiration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
